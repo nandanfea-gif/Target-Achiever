@@ -2,8 +2,8 @@
 
 @layer base {
   :root {
-    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     --navy-deep: #071A36;
     --royal-blue: #123F7A;
@@ -13,10 +13,19 @@
     --soft-bg: #F4F7FC;
   }
 
+  html, body {
+    overscroll-behavior-y: contain;
+    -webkit-tap-highlight-color: transparent;
+  }
+
   body {
     font-family: var(--font-body);
     background-color: #F4F7FC;
     color: #071A36;
+  }
+
+  button, a, select, input {
+    touch-action: manipulation;
   }
 
   h1, h2, h3, h4, .font-display {
@@ -29,14 +38,14 @@
   }
 
   .font-urdu {
-    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', Tahoma, Arial, sans-serif;
+    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Droid Arabic Naskh', 'Jameel Noori Nastaleeq', Tahoma, Arial, sans-serif;
     line-height: 2;
   }
 
   .urdu-rtl {
     direction: rtl;
     text-align: right;
-    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', Tahoma, Arial, sans-serif;
+    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Droid Arabic Naskh', 'Jameel Noori Nastaleeq', Tahoma, Arial, sans-serif;
     line-height: 2;
   }
 }
